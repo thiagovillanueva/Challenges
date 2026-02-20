@@ -53,7 +53,7 @@ def obtener_movimiento_actual(posicion_actual):
 def distancia(pos1, pos2):
     return abs(pos1[0] - pos2[0]) + abs(pos1[1] - pos2[1])
 
-# --- NUEVO PASO: EL CEREBRO DE LA IA ---
+#  NUEVO PASO: EL CEREBRO DE LA IA algoritmo minimax basicamente
 # Esta es la función Minimax. Aquí ocurre la RECURSIVIDAD (la función se llama a sí misma)
 # y tiene los CASOS BASE para saber cuándo detenerse.
 
